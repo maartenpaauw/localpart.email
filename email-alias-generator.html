@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email alias generator: a unique address per website</title>
+<meta name="description" content="Free email alias generator. Type a website and your domain or mailbox, and get a unique address for that site with a catch-all, plus addressing, a subdomain or a signed alias.">
+
+<link rel="canonical" href="https://localpart.email/email-alias-generator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Localpart">
+<meta property="og:title" content="Email alias generator: a unique address per website">
+<meta property="og:description" content="Free email alias generator. Type a website and your domain or mailbox, and get a unique address for that site with a catch-all, plus addressing, a subdomain or a signed alias.">
+<meta property="og:url" content="https://localpart.email/email-alias-generator.html">
+<meta property="og:image" content="https://localpart.email/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15233b">
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="preload" href="./assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://localpart.email/email-alias-generator.html",
+   "url": "https://localpart.email/email-alias-generator.html",
+   "name": "Email alias generator: a unique address per website",
+   "description": "Free email alias generator. Type a website and your domain or mailbox, and get a unique address for that site with a catch-all, plus addressing, a subdomain or a signed alias.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://localpart.email/#website"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Localpart",
+     "item": "https://localpart.email/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Email alias generator",
+     "item": "https://localpart.email/email-alias-generator.html"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Email alias generator",
+   "url": "https://localpart.email/email-alias-generator.html",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is this generator free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It runs in your browser and needs no account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do these addresses work right away?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A plus address works right away at providers that support plus addressing. The other three need a setting at your mail provider first: a catch-all for the catch-all and signed addresses, and wildcard subdomains for a subdomain per site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where does the name in the address come from?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From the website you type. For github.com the name is github, for accounts.google.com it is google, and for amazon.co.uk it is amazon. Anything that is not a letter or a digit becomes a hyphen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is anything I type stored?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your domain, name and mailbox are remembered in this browser so you do not have to retype them. Nothing is sent to a server."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="./index.html" aria-label="Localpart, home"><span class="lp">local</span>part</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav" aria-label="Main"><ul><li><a href="./email-alias-strategies.html">Strategies</a></li><li><a href="./email-alias-generator.html" aria-current="page">Generator</a></li><li><a href="./compare.html">Compare</a></li><li><a href="./support.html">Support</a></li><li><a class="price-link" href="./index.html#price">€2, once</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<header class="page-head wrap">
+  <p class="crumbs"><a href="./index.html">Localpart</a></p>
+  <p class="pattern" aria-hidden="true"><span class="lp">github</span>@example.com</p>
+  <h1>Email alias generator</h1>
+</header>
+
+<div class="wrap">
+  <p class="lead prose">Type a website and get an email address made for it, in four different ways. Use it to sign up, and
+  you will always know which site an email came from.</p>
+
+  <form class="tool" data-tool>
+    <div class="fields">
+      <div class="field"><label for="in-site">Website or app</label><input id="in-site" data-in="site" type="text" placeholder="github.com" value="github.com" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><p class="hint">A web address or just a name.</p></div>
+      <div class="field"><label for="in-domain">Your domain</label><input id="in-domain" data-in="domain" type="text" placeholder="example.com" value="" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><p class="hint">A domain or a subdomain, such as mail.example.com.</p></div>
+      <div class="field"><label for="in-local">Your name</label><input id="in-local" data-in="local" type="text" placeholder="you" value="" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><p class="hint">For a subdomain per site.</p></div>
+      <div class="field"><label for="in-mailbox">Your mailbox</label><input id="in-mailbox" data-in="mailbox" type="email" placeholder="you@gmail.com" value="" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><p class="hint">For plus addressing.</p></div>
+    </div>
+    <div class="results">
+      <div class="result"><div style="min-width:0"><span class="label">Catch-all</span><output data-out="catchall" data-empty="Fill in a website and your domain." class="empty">Fill in a website and your domain.</output></div><button class="copy" type="button" disabled>Copy</button></div>
+      <div class="result"><div style="min-width:0"><span class="label">Subdomain per site</span><output data-out="subdomain" data-empty="Fill in a website, your name and your domain." class="empty">Fill in a website, your name and your domain.</output></div><button class="copy" type="button" disabled>Copy</button></div>
+      <div class="result"><div style="min-width:0"><span class="label">Plus addressing</span><output data-out="plus" data-empty="Fill in a website and your mailbox." class="empty">Fill in a website and your mailbox.</output></div><button class="copy" type="button" disabled>Copy</button></div>
+      <div class="result"><div style="min-width:0"><span class="label">Signed alias</span><output data-out="signed" data-empty="Fill in a website and your domain." class="empty">Fill in a website and your domain.</output></div><button class="copy" type="button" disabled>Copy</button></div>
+    </div>
+    <input type="hidden" data-in="key">
+    <p class="tool-note">This runs in your browser. Nothing you type is sent anywhere. Your domain is remembered in this browser only.</p>
+  </form>
+
+  <div class="prose">
+    <h2>Which address should you use?</h2>
+    <ul>
+      <li><a href="./plus-addressing.html">Plus addressing</a> if you have a normal mailbox at Gmail, Outlook, iCloud, Proton or Fastmail and no domain of your own. It works without any setup.</li>
+      <li><a href="./catch-all-email.html">Catch-all</a> if you have your own domain. It gives the cleanest addresses, and a site cannot strip a tag to find your real address.</li>
+      <li><a href="./subdomain-addressing.html">A subdomain per site</a> if you want to keep one name before the @ and your mail server accepts every subdomain.</li>
+      <li><a href="./signed-email-alias.html">A signed alias</a> if you use a catch-all and want to tell your own addresses from made-up ones.</li>
+    </ul>
+    <p>The <a href="./email-alias-strategies.html">comparison of all strategies</a> goes into the trade-offs.</p>
+
+    <h2>How to use an address from the generator</h2>
+    <ol>
+      <li>Type the site you are signing up for, such as <code>github.com</code>.</li>
+      <li>Fill in your domain or your mailbox once. This browser remembers it.</li>
+      <li>Copy the address and paste it into the sign-up form.</li>
+    </ol>
+    <p>That is three steps and a switch between tabs, every time. The Localpart app does the same from inside Safari with one tap.</p>
+
+    <h2>Questions</h2>
+  </div>
+  <div class="faq"><details><summary>Is this generator free?</summary><p>Yes. It runs in your browser and needs no account.</p></details><details><summary>Do these addresses work right away?</summary><p>A plus address works right away at providers that support plus addressing. The other three need a setting at your mail provider first: a catch-all for the catch-all and signed addresses, and wildcard subdomains for a subdomain per site.</p></details><details><summary>Where does the name in the address come from?</summary><p>From the website you type. For github.com the name is github, for accounts.google.com it is google, and for amazon.co.uk it is amazon. Anything that is not a letter or a digit becomes a hyphen.</p></details><details><summary>Is anything I type stored?</summary><p>Your domain, name and mailbox are remembered in this browser so you do not have to retype them. Nothing is sent to a server.</p></details></div>
+  <aside class="app">
+  <div>
+    <h2>Localpart does this in 1 tap</h2>
+    <p>Localpart is a Safari extension for iPhone. Tap an email field and it fills in the address for that site,
+    then remembers which address you used where. <a href="./index.html">See how it works</a>.</p>
+  </div>
+  <div class="actions"><span class="store"><a class="store-badge" href="#"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download Localpart on the App Store" width="169" height="56" onerror="this.closest('.store').classList.add('failed')"></a><span class="badge-price">€2, once</span><a class="btn btn-primary fallback" href="#">Get Localpart for €2</a></span></div>
+</aside>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid"><div><h2>Strategies</h2><ul><li><a href="./email-alias-strategies.html">All strategies compared</a></li><li><a href="./catch-all-email.html">Catch-all</a></li><li><a href="./plus-addressing.html">Plus addressing</a></li><li><a href="./subdomain-addressing.html">Subdomain addressing</a></li><li><a href="./signed-email-alias.html">Signed alias</a></li></ul></div><div><h2>Tools</h2><ul><li><a href="./email-alias-generator.html">Email alias generator</a></li><li><a href="./local-part.html">Email address anatomy</a></li><li><a href="./test.html">Test the Safari extension</a></li></ul></div><div><h2>Guides</h2><ul><li><a href="./guides.html">All guides</a></li><li><a href="./guide-who-leaked-my-email.html">Find out who leaked your email</a></li><li><a href="./guide-set-up-a-catch-all.html">Set up a catch-all</a></li><li><a href="./compare.html">Localpart or a forwarding service</a></li><li><a href="./local-part.html">What is the local part?</a></li></ul></div><div><h2>Localpart</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./support.html">Support</a></li><li><a href="./privacy.html">Privacy</a></li></ul></div></div>
+    <p class="legal">© 2026 Localpart. Questions? <a href="mailto:hello@localpart.email">hello@localpart.email</a>.
+    This site uses no cookies and no tracking. The tools run in your browser.</p>
+  </div>
+</footer>
+<script src="./assets/localpart.js" defer></script>
+</body>
+</html>

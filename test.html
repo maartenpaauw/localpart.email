@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test the Localpart Safari extension</title>
+<meta name="description" content="A page with a sign-up form and a login form to check that the Localpart Safari extension works. The forms go nowhere.">
+
+<link rel="canonical" href="https://localpart.email/test.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Localpart">
+<meta property="og:title" content="Test the Localpart Safari extension">
+<meta property="og:description" content="A page with a sign-up form and a login form to check that the Localpart Safari extension works. The forms go nowhere.">
+<meta property="og:url" content="https://localpart.email/test.html">
+<meta property="og:image" content="https://localpart.email/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15233b">
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="preload" href="./assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://localpart.email/test.html",
+   "url": "https://localpart.email/test.html",
+   "name": "Test the Localpart Safari extension",
+   "description": "A page with a sign-up form and a login form to check that the Localpart Safari extension works. The forms go nowhere.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://localpart.email/#website"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Localpart",
+     "item": "https://localpart.email/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Test page",
+     "item": "https://localpart.email/test.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="./index.html" aria-label="Localpart, home"><span class="lp">local</span>part</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav" aria-label="Main"><ul><li><a href="./email-alias-strategies.html">Strategies</a></li><li><a href="./email-alias-generator.html">Generator</a></li><li><a href="./compare.html">Compare</a></li><li><a href="./support.html">Support</a></li><li><a class="price-link" href="./index.html#price">€2, once</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<header class="page-head wrap">
+  <p class="crumbs"><a href="./index.html">Localpart</a></p>
+  
+  <h1>Test the Safari extension</h1>
+</header>
+
+<div class="wrap" data-test>
+  <div class="prose">
+    <p class="lead">Tap an email field below. If Localpart is switched on, Safari suggests your address in a small menu at the field.
+    Nothing on this page is sent anywhere.</p>
+    <ul class="status" aria-live="polite">
+      <li data-step="offered"><span class="dot"></span><span>Localpart gave a field on this page its suggestions</span></li>
+      <li data-step="filled"><span class="dot"></span><span>You picked a suggested address</span></li>
+    </ul>
+  </div>
+
+  <div class="forms">
+    <form novalidate>
+      <h2>Create an account</h2>
+      <label for="t-email">Email</label>
+      <input id="t-email" name="email" type="email" autocomplete="email">
+      <label for="t-new">Password</label>
+      <input id="t-new" name="password" type="password" autocomplete="new-password">
+      <button class="btn btn-plain" type="submit">Create account</button>
+      <p class="sent" role="status"></p>
+    </form>
+    <form novalidate>
+      <h2>Log in</h2>
+      <label for="t-login">Email</label>
+      <input id="t-login" name="email" type="email" autocomplete="username">
+      <label for="t-current">Password</label>
+      <input id="t-current" name="password" type="password" autocomplete="current-password">
+      <button class="btn btn-plain" type="submit">Log in</button>
+      <p class="sent" role="status"></p>
+    </form>
+    <form novalidate>
+      <h2>Newsletter</h2>
+      <label for="t-news">Your email address</label>
+      <input id="t-news" name="newsletter" type="text" inputmode="email">
+      <button class="btn btn-plain" type="submit">Subscribe</button>
+      <p class="sent" role="status"></p>
+    </form>
+  </div>
+
+  <div class="prose">
+    <h2>Nothing appears?</h2>
+    <ol>
+      <li>Open the Settings app and go to Apps, Safari, Extensions.</li>
+      <li>Tap Localpart and switch the extension on.</li>
+      <li>Under All Websites, choose Allow.</li>
+      <li>Come back to this page and reload it.</li>
+    </ol>
+    <p>Localpart suggests nothing in a private tab, and nothing in a field that already holds other text. All three forms
+    above get the same suggestions. More help is on the <a href="./support.html">support page</a>.</p>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid"><div><h2>Strategies</h2><ul><li><a href="./email-alias-strategies.html">All strategies compared</a></li><li><a href="./catch-all-email.html">Catch-all</a></li><li><a href="./plus-addressing.html">Plus addressing</a></li><li><a href="./subdomain-addressing.html">Subdomain addressing</a></li><li><a href="./signed-email-alias.html">Signed alias</a></li></ul></div><div><h2>Tools</h2><ul><li><a href="./email-alias-generator.html">Email alias generator</a></li><li><a href="./local-part.html">Email address anatomy</a></li><li><a href="./test.html">Test the Safari extension</a></li></ul></div><div><h2>Guides</h2><ul><li><a href="./guides.html">All guides</a></li><li><a href="./guide-who-leaked-my-email.html">Find out who leaked your email</a></li><li><a href="./guide-set-up-a-catch-all.html">Set up a catch-all</a></li><li><a href="./compare.html">Localpart or a forwarding service</a></li><li><a href="./local-part.html">What is the local part?</a></li></ul></div><div><h2>Localpart</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./support.html">Support</a></li><li><a href="./privacy.html">Privacy</a></li></ul></div></div>
+    <p class="legal">© 2026 Localpart. Questions? <a href="mailto:hello@localpart.email">hello@localpart.email</a>.
+    This site uses no cookies and no tracking. The tools run in your browser.</p>
+  </div>
+</footer>
+<script src="./assets/localpart.js" defer></script>
+</body>
+</html>

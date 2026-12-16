@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to set up a catch-all email address on your own domain</title>
+<meta name="description" content="A catch-all delivers mail for every address on your domain to one inbox. What you need, where to find the setting at Fastmail, Proton, iCloud and Google Workspace, and how to test it.">
+
+<link rel="canonical" href="https://localpart.email/guide-set-up-a-catch-all.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Localpart">
+<meta property="og:title" content="How to set up a catch-all email address on your own domain">
+<meta property="og:description" content="A catch-all delivers mail for every address on your domain to one inbox. What you need, where to find the setting at Fastmail, Proton, iCloud and Google Workspace, and how to test it.">
+<meta property="og:url" content="https://localpart.email/guide-set-up-a-catch-all.html">
+<meta property="og:image" content="https://localpart.email/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15233b">
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="preload" href="./assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://localpart.email/guide-set-up-a-catch-all.html",
+   "url": "https://localpart.email/guide-set-up-a-catch-all.html",
+   "name": "How to set up a catch-all email address on your own domain",
+   "description": "A catch-all delivers mail for every address on your domain to one inbox. What you need, where to find the setting at Fastmail, Proton, iCloud and Google Workspace, and how to test it.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://localpart.email/#website"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Localpart",
+     "item": "https://localpart.email/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://localpart.email/guides.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Set up a catch-all",
+     "item": "https://localpart.email/guide-set-up-a-catch-all.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need a paid plan for a catch-all?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At Fastmail, Proton Mail, Google Workspace and iCloud+, yes. Hosting mail on your own domain is part of a paid plan there, and the catch-all comes with it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will a catch-all change my existing addresses?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Addresses and aliases that exist keep working. The catch-all only receives mail for addresses that do not exist."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I switch a catch-all off again?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the same place where you switched it on. Mail to addresses that do not exist is then refused again, so change the address at sites where you used one first."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "How to set up a catch-all on your own domain",
+   "description": "A catch-all delivers mail for every address on your domain to one inbox. What you need, where to find the setting at Fastmail, Proton, iCloud and Google Workspace, and how to test it.",
+   "url": "https://localpart.email/guide-set-up-a-catch-all.html",
+   "datePublished": "2026-12-11",
+   "dateModified": "2026-12-11",
+   "author": {
+    "@id": "https://localpart.email/#org"
+   },
+   "publisher": {
+    "@id": "https://localpart.email/#org"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="./index.html" aria-label="Localpart, home"><span class="lp">local</span>part</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="site-nav" id="nav" aria-label="Main"><ul><li><a href="./email-alias-strategies.html">Strategies</a></li><li><a href="./email-alias-generator.html">Generator</a></li><li><a href="./compare.html">Compare</a></li><li><a href="./support.html">Support</a></li><li><a class="price-link" href="./index.html#price">€2, once</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<header class="page-head wrap">
+  <p class="crumbs"><a href="./index.html">Localpart</a> / <a href="./guides.html">Guides</a></p>
+  
+  <h1>How to set up a catch-all on your own domain</h1>
+</header>
+
+<div class="wrap">
+  <div class="prose">
+    <p class="lead">A <a href="./catch-all-email.html">catch-all</a> delivers mail for every address on your domain to one inbox.
+    Setting it up takes a few minutes once your domain already receives mail.</p>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>A domain of your own.</li>
+      <li>A mail provider that hosts mail for that domain, with the mail (MX) records of the domain pointing to it.</li>
+      <li>A plan at that provider that includes a catch-all.</li>
+    </ul>
+
+    <h2>Step 1: find the setting</h2>
+    <p>The setting lives with your domain, not with your mailbox, and it goes by several names:</p>
+  </div>
+  <div class="table"><table>
+    <thead><tr><th>Provider</th><th>What to look for</th></tr></thead>
+    <tbody>
+      <tr><th>Fastmail</th><td>A wildcard alias, written as <code>*@yourdomain.com</code></td></tr>
+      <tr><th>Proton Mail</th><td>Set catch-all, under the domain names of your organization. Paid plans.</td></tr>
+      <tr><th>iCloud+ custom domain</th><td>Allow All, under Custom Email Domain</td></tr>
+      <tr><th>Google Workspace</th><td>A catch-all address, in the routing settings of Gmail</td></tr>
+      <tr><th>Web hosting with cPanel</th><td>Default Address</td></tr>
+    </tbody>
+  </table></div>
+  <div class="prose">
+    <p>Menus move around. If you cannot find it, search the help pages of your provider for "catch-all".</p>
+
+    <h2>Step 2: choose where the mail goes</h2>
+    <p>Point the catch-all at the mailbox you read every day, or at a separate folder or address if you want to keep it apart.</p>
+
+    <h2>Step 3: test it</h2>
+    <p>From another account, send a message to an address you just made up, such as <span class="addr">test-123@yourdomain.com</span>.
+    If it arrives, the catch-all works. If it bounces, the setting is not active yet or the mail records of the domain point elsewhere.</p>
+
+    <h2>Optional: put it on a subdomain</h2>
+    <p>If you would rather not accept every address on your main domain, use a subdomain such as <code>mail.yourdomain.com</code>.
+    Add it as a domain at your provider, give it its own mail records, and switch the catch-all on for the subdomain only.
+    Your addresses then look like <span class="addr"><span class="lp">shop</span>@mail.yourdomain.com</span>.</p>
+
+    <h2>Keeping it tidy</h2>
+    <ul>
+      <li>Filter on the address a message was sent to. That is the reliable way to sort or block mail per site.</li>
+      <li>When an address starts getting spam, block that one address with a rule.</li>
+      <li>If guessed addresses become a nuisance, switch to a subdomain or to <a href="./signed-email-alias.html">signed aliases</a>.</li>
+    </ul>
+
+    <h2>Questions</h2>
+  </div>
+  <div class="faq"><details><summary>Do I need a paid plan for a catch-all?</summary><p>At Fastmail, Proton Mail, Google Workspace and iCloud+, yes. Hosting mail on your own domain is part of a paid plan there, and the catch-all comes with it.</p></details><details><summary>Will a catch-all change my existing addresses?</summary><p>No. Addresses and aliases that exist keep working. The catch-all only receives mail for addresses that do not exist.</p></details><details><summary>How do I switch a catch-all off again?</summary><p>In the same place where you switched it on. Mail to addresses that do not exist is then refused again, so change the address at sites where you used one first.</p></details></div>
+  <aside class="app">
+  <div>
+    <h2>Localpart does this in 1 tap</h2>
+    <p>Localpart is a Safari extension for iPhone. Tap an email field and it fills in the address for that site,
+    then remembers which address you used where. <a href="./index.html">See how it works</a>.</p>
+  </div>
+  <div class="actions"><span class="store"><a class="store-badge" href="#"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download Localpart on the App Store" width="169" height="56" onerror="this.closest('.store').classList.add('failed')"></a><span class="badge-price">€2, once</span><a class="btn btn-primary fallback" href="#">Get Localpart for €2</a></span></div>
+</aside>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid"><div><h2>Strategies</h2><ul><li><a href="./email-alias-strategies.html">All strategies compared</a></li><li><a href="./catch-all-email.html">Catch-all</a></li><li><a href="./plus-addressing.html">Plus addressing</a></li><li><a href="./subdomain-addressing.html">Subdomain addressing</a></li><li><a href="./signed-email-alias.html">Signed alias</a></li></ul></div><div><h2>Tools</h2><ul><li><a href="./email-alias-generator.html">Email alias generator</a></li><li><a href="./local-part.html">Email address anatomy</a></li><li><a href="./test.html">Test the Safari extension</a></li></ul></div><div><h2>Guides</h2><ul><li><a href="./guides.html">All guides</a></li><li><a href="./guide-who-leaked-my-email.html">Find out who leaked your email</a></li><li><a href="./guide-set-up-a-catch-all.html">Set up a catch-all</a></li><li><a href="./compare.html">Localpart or a forwarding service</a></li><li><a href="./local-part.html">What is the local part?</a></li></ul></div><div><h2>Localpart</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./support.html">Support</a></li><li><a href="./privacy.html">Privacy</a></li></ul></div></div>
+    <p class="legal">© 2026 Localpart. Questions? <a href="mailto:hello@localpart.email">hello@localpart.email</a>.
+    This site uses no cookies and no tracking. The tools run in your browser.</p>
+  </div>
+</footer>
+<script src="./assets/localpart.js" defer></script>
+</body>
+</html>

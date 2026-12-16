@@ -1,0 +1,88 @@
+# The Localpart website
+
+A static site for localpart.email: plain HTML, one CSS file and one JavaScript file. There is no build step,
+no framework and no server code. Every `.html` file in this folder is a page, and what you see in the file is
+what goes online.
+
+The app itself lives in a separate, private repository.
+
+## Preview
+
+Open `index.html` in a browser. All links are relative, so the site also works straight from the folder.
+For a closer match with the live site, run `python3 -m http.server` in this folder (optional).
+
+## Put it online
+
+The site is hosted on GitHub Pages, straight from the `main` branch of this repository. Every push to `main`
+goes live within a minute or so. There is no workflow to maintain.
+
+- `CNAME` holds the domain, `localpart.email`. GitHub Pages reads it.
+- `.nojekyll` tells GitHub Pages to serve the files as they are.
+- GitHub Pages serves `404.html` for unknown addresses by itself.
+
+## Change something
+
+- **Text:** edit the `.html` file of that page.
+- **Look:** `assets/style.css`.
+- **The generators on the strategy pages:** `assets/localpart.js`.
+- **Header, navigation and footer** are repeated in every page. To change a link or add a page, search the
+  folder for the old text (for example `grep -l "Support" *.html`) and change it in each file. Ask Claude
+  to do it for you, it is a five-second job.
+- **A new page:** copy an existing page that looks like it, change the text, and also add the page to
+  `sitemap.xml` and `llms.txt`.
+
+Page files sit next to each other: `plus-addressing.html`, `guide-set-up-a-catch-all.html`, and so on.
+Each page has its own title, description, canonical address (`<link rel="canonical">`) and structured
+data (`<script type="application/ld+json">`). Keep the canonical address equal to the file name.
+
+## Before launch
+
+The site is written as if the app is live.
+
+- **App Store link:** every "Get Localpart for €2" button has `href="#"` and leads nowhere. Replace it with
+  the real App Store link (find them with `grep -n 'href="#"' *.html`). On the home page, also add
+  `"downloadUrl"` with the same link to the `SoftwareApplication` entry in the structured data.
+- **Apple's badge:** the site loads the black "Download on the App Store" badge from Apple, the way Apple's
+  own embed code does (`tools.applemediaservices.com`). When the image cannot be loaded, the yellow button
+  takes its place. Open `index.html` once to check that the badge shows. To host the badge yourself,
+  download the SVG from https://developer.apple.com/app-store/marketing/guidelines/ and use it in the
+  `<img>` tags instead. Apple's rules: do not change the artwork, keep a quarter of its height free around
+  it, and show it only once the app can be downloaded.
+- **Contact address:** `hello@localpart.email` is used on the support and privacy pages and in the footer.
+  Make sure that mailbox exists.
+- **Publisher:** the footer and the privacy policy say "Localpart". Change it to your own name or company
+  as it will appear in the App Store.
+- **Quotes and founder note:** both are on the home page (`index.html`) and marked with a `PLACEHOLDER`
+  comment. The three quotes and their names are made up: replace them with real ones, or delete the section.
+  The founder note is a draft with "Your name" as signature: write it in your own words. Search for
+  `PLACEHOLDER` to find both.
+
+Things to check by hand:
+
+- The privacy policy is a draft. Read it against what the released app really does, and have it checked if
+  you want certainty. The line about server logs depends on your host.
+- The site says the app does not work in other apps yet, that a Mac version is in the works, and that the
+  strategies and the address list are kept in the user's own iCloud. Keep those lines true at release.
+- The pretend sign-up form on the home page still draws its own list under the field. In the app Safari now
+  shows the suggestions itself, in a small menu at the field. Redraw the example when the real look is settled.
+- The App Store needs a privacy policy address and a support address that are live at review time:
+  `https://localpart.email/privacy.html` and `https://localpart.email/support.html`.
+- The test button in the app still opens github.com/signup. Point it at `https://localpart.email/test.html`
+  once the site is live.
+- Add the site to Google Search Console and Bing Webmaster Tools and submit `sitemap.xml`.
+
+## For search engines and AI assistants
+
+- Every page has its own title, description, canonical address and structured data (FAQ, breadcrumbs, and a
+  web application entry for the tools).
+- `sitemap.xml` and `robots.txt` are plain files. Crawlers of AI assistants are allowed. The `lastmod`
+  dates in `sitemap.xml` are from the day the site was written; update them when you change a page.
+- `llms.txt` lists the pages with a summary.
+- No cookies, no tracking, no content from other sites. Fonts are served from the site itself (both are
+  under the SIL Open Font License).
+
+## The logo
+
+The source files of the logo (the app icon, the Mac icons and the wordmark) are kept with the app, not in this
+repository.
+The site uses `assets/icon.svg`, `assets/favicon-*.png`, `assets/apple-touch-icon.png` and `assets/icon-512.png`.

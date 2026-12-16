@@ -1,0 +1,32 @@
+# Localpart
+
+> Localpart is a Safari extension for iPhone that fills in a different email address on every website, such as github@yourdomain.com, using a catch-all on your own domain, a subdomain per site, plus addressing or a signed alias. Mail keeps arriving in the inbox you already have. One-time price: €2. No account, no server, no subscription.
+
+This site also explains the strategies for using a unique email address per website and has free generators that run in the browser.
+
+## Localpart
+
+- [Find out who sold your email address](https://localpart.email/): Localpart gives every website its own email address, such as github@yourdomain.com, with 1 tap in Safari on iPhone. When spam arrives, the address names the company that leaked it. €2, once.
+- [Support](https://localpart.email/support.html): Help with Localpart: switching on the Safari extension, what to do when no address appears, how leaked addresses work, and how to get in touch.
+- [Privacy](https://localpart.email/privacy.html): Localpart collects nothing. The app has no server and no account of its own, and this website uses no cookies and no tracking.
+
+## Tools
+
+- [Email alias generator](https://localpart.email/email-alias-generator.html): Free email alias generator. Type a website and your domain or mailbox, and get a unique address for that site with a catch-all, plus addressing, a subdomain or a signed alias.
+- [Test page](https://localpart.email/test.html): A page with a sign-up form and a login form to check that the Localpart Safari extension works. The forms go nowhere.
+
+## Strategies
+
+- [Email alias strategies](https://localpart.email/email-alias-strategies.html): Catch-all, plus addressing, subdomains, random and signed aliases, forwarding services and disposable addresses: what each strategy does, what it needs and when to pick it.
+- [Catch-all email](https://localpart.email/catch-all-email.html): A catch-all delivers mail for every address on your domain to one inbox. Use it to give every website its own address, such as github@yourdomain.com. With a free generator.
+- [Plus addressing](https://localpart.email/plus-addressing.html): Plus addressing adds a tag to your email address, such as you+github@gmail.com. See which providers support it, where it falls short, and generate plus addresses.
+- [Subdomain addressing](https://localpart.email/subdomain-addressing.html): With subdomain addressing the website becomes a subdomain of your address, such as you@github.example.com. How it works, what your mail server needs, and a generator.
+- [Signed alias](https://localpart.email/signed-email-alias.html): A signed alias adds a short code to an address, such as github.a8f3@yourdomain.com. Only your secret key produces the right code. Generate and check signed aliases in your browser.
+
+## Guides
+
+- [The local part](https://localpart.email/local-part.html): The local part is everything before the @ in an email address. Its rules: at most 64 characters, which characters are allowed, dots, plus tags and capitals. With a tool that takes an address apart.
+- [Compare](https://localpart.email/compare.html): Forwarding services such as Hide My Email, SimpleLogin and addy.io create aliases that forward to your inbox. Localpart makes addresses on your own domain. An honest comparison.
+- [Guides](https://localpart.email/guides.html): Practical guides: find out who leaked your email address, set up a catch-all on your own domain, and choose between your own domain and a forwarding service.
+- [Who leaked my email?](https://localpart.email/guide-who-leaked-my-email.html): Give every website its own email address and the address itself shows where spam came from. How to set it up, how to read the To line, and what to do when an address leaks.
+- [Set up a catch-all](https://localpart.email/guide-set-up-a-catch-all.html): A catch-all delivers mail for every address on your domain to one inbox. What you need, where to find the setting at Fastmail, Proton, iCloud and Google Workspace, and how to test it.
