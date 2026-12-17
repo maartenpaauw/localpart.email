@@ -39,7 +39,7 @@ data (`<script type="application/ld+json">`). Keep the canonical address equal t
 
 The site is written as if the app is live.
 
-- **App Store link:** every "Get Localpart for €2" button has `href="#"` and leads nowhere. Replace it with
+- **App Store link:** every "Get Localpart for €4.99" button has `href="#"` and leads nowhere. Replace it with
   the real App Store link (find them with `grep -n 'href="#"' *.html`). On the home page, also add
   `"downloadUrl"` with the same link to the `SoftwareApplication` entry in the structured data.
 - **Apple's badge:** the site loads the black "Download on the App Store" badge from Apple, the way Apple's
