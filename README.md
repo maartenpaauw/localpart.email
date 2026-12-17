@@ -53,7 +53,7 @@ The site is written as if the app is live.
 - **Publisher:** the footer and the privacy policy say "Localpart". Change it to your own name or company
   as it will appear in the App Store.
 - **Founder note:** it is on the home page (`index.html`) and marked with a `PLACEHOLDER` comment. The text is
-  a draft with "Your name" as signature: write it in your own words.
+  a draft: write it in your own words.
 - **Quotes:** the home page has no quotes from users. An earlier draft had three made-up ones, and they were
   taken out. To add real ones, put a `<div class="quotes">` with a `<figure>` per quote (a `<blockquote>` and
   a `<figcaption>` with the name and the role) in a section of its own. The styles for it are still in
