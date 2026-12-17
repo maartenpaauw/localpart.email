@@ -52,10 +52,12 @@ The site is written as if the app is live.
   Make sure that mailbox exists.
 - **Publisher:** the footer and the privacy policy say "Localpart". Change it to your own name or company
   as it will appear in the App Store.
-- **Quotes and founder note:** both are on the home page (`index.html`) and marked with a `PLACEHOLDER`
-  comment. The three quotes and their names are made up: replace them with real ones, or delete the section.
-  The founder note is a draft with "Your name" as signature: write it in your own words. Search for
-  `PLACEHOLDER` to find both.
+- **Founder note:** it is on the home page (`index.html`) and marked with a `PLACEHOLDER` comment. The text is
+  a draft: write it in your own words.
+- **Quotes:** the home page has no quotes from users. An earlier draft had three made-up ones, and they were
+  taken out. To add real ones, put a `<div class="quotes">` with a `<figure>` per quote (a `<blockquote>` and
+  a `<figcaption>` with the name and the role) in a section of its own. The styles for it are still in
+  `assets/style.css`.
 
 Things to check by hand:
 
