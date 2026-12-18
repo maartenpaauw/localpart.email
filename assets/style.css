@@ -92,6 +92,20 @@ strong { font-weight: 650; }
 @media (max-width: 700px) { .caught .inbox { margin-top: 0; } }
 .linklike { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 
+/* Screenshots of the app. A phone screenshot gets the round corners of the phone; the Mac window brings
+   its own corners and shadow. */
+.shots { display: grid; grid-template-columns: 1fr 1fr 2.6fr; gap: 2rem 2.2rem; align-items: start; margin-top: 2.4rem; }
+.shot-mac { align-self: center; }
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot-phone img { border: 1px solid var(--line); border-radius: 12.5% / 5.75%; box-shadow: 0 1.2rem 2.4rem -1.4rem rgba(21, 35, 59, 0.45); }
+.shot-mac img { margin: -3% -5% -6%; width: 110%; max-width: none; }
+.shot figcaption { margin-top: 0.9rem; font-size: 0.95rem; color: var(--muted); text-align: center; }
+@media (max-width: 860px) {
+  .shots { grid-template-columns: 1fr 1fr; }
+  .shot-mac { grid-column: 1 / -1; }
+}
+
 /* Quotes from users */
 .quotes { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 2rem; }
 .quotes figure { margin: 0; border-top: 3px solid var(--ink); padding-top: 1rem; }

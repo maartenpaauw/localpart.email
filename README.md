@@ -83,6 +83,21 @@ Things to check by hand:
 - No cookies, no tracking, no content from other sites. Fonts are served from the site itself (both are
   under the SIL Open Font License).
 
+## Screenshots of the app
+
+The home page shows 3 real screenshots of the app, in `assets/app-*.png`. They were made with the example
+data of the app (the scheme Localpart Screenshots, or `-demoData`), so they show made-up sites on `example.com`.
+
+- `app-iphone-addresses.png` and `app-iphone-address.png`: the simulator of an iPhone 17 Pro Max in the light
+  appearance, saved with `xcrun simctl io <device> screenshot` and made 660 pixels wide. The round corners
+  come from `assets/style.css`.
+- `app-mac.png`: the window of the Mac app with its own shadow, 860 by 580 points. It was made on a screen
+  that is not a Retina screen, so it has 1 pixel per point. Make it again on a Retina screen for a sharper one.
+
+To replace one, keep the file name and change `width` and `height` of its `<img>` in `index.html` when the
+size is different. The caption of the Mac screenshot says that version is in the works: change it when the Mac
+app is out.
+
 ## The logo
 
 The source files of the logo (the app icon, the Mac icons and the wordmark) are kept with the app, not in this
