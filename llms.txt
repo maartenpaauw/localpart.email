@@ -1,12 +1,12 @@
 # Localpart
 
-> Localpart is a Safari extension for iPhone that fills in a different email address on every website, such as github@yourdomain.com, using a catch-all on your own domain, a subdomain per site, plus addressing or a signed alias. Mail keeps arriving in the inbox you already have. One-time price: €4.99. No account, no server, no subscription.
+> Localpart is a Safari extension for iPhone, iPad and Mac that fills in a different email address on every website, such as github@yourdomain.com, using a catch-all on your own domain, a subdomain per site, plus addressing or a signed alias. Mail keeps arriving in the inbox you already have. One-time price: €4.99 for iPhone, iPad and Mac together. No account, no server, no subscription.
 
 This site also explains the strategies for using a unique email address per website and has free generators that run in the browser.
 
 ## Localpart
 
-- [Find out who sold your email address](https://localpart.email/): Localpart gives every website its own email address, such as github@yourdomain.com, with 1 tap in Safari on iPhone. When spam arrives, the address names the company that leaked it. €4.99, once.
+- [Find out who sold your email address](https://localpart.email/): Localpart gives every website its own email address, such as github@yourdomain.com, in Safari on iPhone, iPad and Mac. When spam arrives, the address names the company that leaked it. €4.99, once.
 - [Support](https://localpart.email/support.html): Help with Localpart: switching on the Safari extension, what to do when no address appears, how leaked addresses work, and how to get in touch.
 - [Privacy](https://localpart.email/privacy.html): Localpart collects nothing. The app has no server and no account of its own, and this website uses no cookies and no tracking.
 

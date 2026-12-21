@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://localpart.email/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://localpart.email/email-alias-generator.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/email-alias-strategies.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/catch-all-email.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/plus-addressing.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/subdomain-addressing.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/signed-email-alias.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/local-part.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/compare.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/guides.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/guide-who-leaked-my-email.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/guide-set-up-a-catch-all.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://localpart.email/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/email-alias-generator.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/email-alias-strategies.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/catch-all-email.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/plus-addressing.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/subdomain-addressing.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/signed-email-alias.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/local-part.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/compare.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/guides.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/guide-who-leaked-my-email.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpart.email/guide-set-up-a-catch-all.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://localpart.email/test.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://localpart.email/support.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://localpart.email/support.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://localpart.email/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
