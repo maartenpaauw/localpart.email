@@ -65,8 +65,9 @@ Things to check by hand:
   you want certainty. The line about server logs depends on your host.
 - The site says the app does not work in other apps yet, that a Mac version is in the works, and that the
   strategies and the address list are kept in the user's own iCloud. Keep those lines true at release.
-- The pretend sign-up form on the home page still draws its own list under the field. In the app Safari now
-  shows the suggestions itself, in a small menu at the field. Redraw the example when the real look is settled.
+- The pretend sign-up form on the home page has a real suggestion list (a `datalist`), like the app gives a field in
+  Safari. The browser draws that list. The panel under the field is a picture of it, and it makes room once somebody
+  goes into the field. Check it in Safari on an iPhone and on a Mac.
 - The App Store needs a privacy policy address and a support address that are live at review time:
   `https://localpart.email/privacy.html` and `https://localpart.email/support.html`.
 - The test button in the app still opens github.com/signup. Point it at `https://localpart.email/test.html`
@@ -97,6 +98,23 @@ data of the app (the scheme Localpart Screenshots, or `-demoData`), so they show
 To replace one, keep the file name and change `width` and `height` of its `<img>` in `index.html` when the
 size is different. The caption of the Mac screenshot says that version is in the works: change it when the Mac
 app is out.
+
+## Videos of the app
+
+The home page has 2 places for a video, each in a comment that starts with `VIDEO` in `index.html`. Put the files in
+`assets/` and take the comment away.
+
+- `video-iphone.mp4` and `video-iphone.jpg` (the picture before it plays), 720 pixels wide: under How it works.
+- `video-mac.mp4` and `video-mac.jpg`, 1600 pixels wide: above the screenshots.
+
+Both only load when somebody presses play.
+
+## The look
+
+Three colours: ink, white and the yellow of the highlight. Yellow and ink are used as large areas: every page starts
+yellow and ends with an ink footer. The part of an address that changes per site is highlighted: yellow on white and
+on ink, white on yellow. The block about the app at the end of a page shows `assets/app-iphone-addresses.png`, set in
+`assets/style.css`.
 
 ## The logo
 
