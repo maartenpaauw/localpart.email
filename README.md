@@ -86,12 +86,17 @@ Things to check by hand:
 
 ## Screenshots of the app
 
-The home page shows 3 real screenshots of the app, in `assets/app-*.png`. They were made with the example
-data of the app (the scheme Localpart Screenshots, or `-demoData`), so they show made-up sites on `example.com`.
+All screenshots were made with the example data of the app (the scheme Localpart Screenshots, or `-demoData`), so
+they show made-up sites on `example.com`. The shop in Safari is a made-up page too.
 
-- `app-iphone-addresses.png` and `app-iphone-address.png`: the simulator of an iPhone 17 Pro Max in the light
-  appearance, saved with `xcrun simctl io <device> screenshot` and made 660 pixels wide. The round corners
-  come from `assets/style.css`.
+- **iPhone:** the simulator of an iPhone 17 Pro Max in US English and the light appearance, saved with
+  `xcrun simctl io <device> screenshot` and made 660 pixels wide. The round corners come from `assets/style.css`.
+  - Home page: `app-iphone-addresses.png`, `app-iphone-address.png`, `safari-iphone-suggestion.png` and
+    `safari-iphone-replacement.png`.
+  - The block about the app at the end of a page: `strategy-*.png`, `strategies-iphone.png` and
+    `safari-iphone-replacement.png`, set in `assets/style.css`. Pages without their own show
+    `app-iphone-addresses.png`.
+  - Support: `settings-iphone-safari.png`.
 - `app-mac.png`: the window of the Mac app with its own shadow, 860 by 580 points. It was made on a screen
   that is not a Retina screen, so it has 1 pixel per point. Make it again on a Retina screen for a sharper one.
 
@@ -101,11 +106,11 @@ app is out.
 
 ## Videos of the app
 
-The home page has 2 places for a video, each in a comment that starts with `VIDEO` in `index.html`. Put the files in
-`assets/` and take the comment away.
-
-- `video-iphone.mp4` and `video-iphone.jpg` (the picture before it plays), 720 pixels wide: under How it works.
-- `video-mac.mp4` and `video-mac.jpg`, 1600 pixels wide: above the screenshots.
+- `video-iphone.mp4` and `video-iphone.jpg` (the picture before it plays), 720 by 1560 pixels, 30 seconds: on the home
+  page, under How it works. Recorded in the simulator, with the captions and the tap marks added afterwards. The mail in
+  it is drawn, because Localpart does not read mail.
+- `video-mac.mp4` and `video-mac.jpg`, 1600 pixels wide, are still to be made. Their place is above the screenshots, in the
+  comment that starts with `VIDEO` in `index.html`. Put the files in `assets/` and take the comment away.
 
 Both only load when somebody presses play.
 

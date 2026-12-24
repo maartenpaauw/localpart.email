@@ -195,7 +195,7 @@
     <h2>Questions about signed aliases</h2>
   </div>
   <div class="faq"><details><summary>What is a signed email alias?</summary><p>A signed alias is an address on your own domain that contains the name of the site and a short code, such as github.a8f3@example.com. The code is calculated from the site name and a secret key, so only you can make a valid one.</p></details><details><summary>Does a signed alias stop spam?</summary><p>Not by itself. Your mail server does not know the key, so it delivers mail to any address. The code lets you tell afterwards whether an address is one of yours or one somebody made up.</p></details><details><summary>How is the code calculated?</summary><p>With HMAC-SHA256 over the site name, using your secret key. The first two bytes of the result are written as four hexadecimal characters.</p></details><details><summary>How hard is the code to guess?</summary><p>Four hexadecimal characters give 65,536 possibilities per site name. That is enough to spot made-up addresses, but it is not meant as strong security.</p></details><details><summary>What happens if I lose the key?</summary><p>Addresses you already used keep receiving mail. You can no longer check them, and new addresses get different codes.</p></details></div>
-  <aside class="app">
+  <aside class="app app-signed">
   <div>
     <h2>Localpart does this in 1 tap</h2>
     <p>Localpart is a Safari extension for iPhone, iPad and Mac. Tap or click an email field and it fills in the address for that site,

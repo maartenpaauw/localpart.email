@@ -117,9 +117,13 @@ strong { font-weight: 650; }
   .shots { grid-template-columns: 1fr 1fr; }
   .shot-mac { grid-column: 1 / -1; }
 }
+.shots-pair { grid-template-columns: repeat(2, minmax(0, 17rem)); justify-content: center; }
+.shots-pair figcaption, .shot-single figcaption { color: var(--muted); }
+.shots-pair img, .shot-single img { border-color: var(--ink); }
+.shot-single { max-width: 17rem; margin-top: 2rem; }
 /* The two videos. They only load when somebody presses play. */
 .film { display: block; width: 100%; height: auto; border-radius: 1.6rem; margin-top: 3rem; background: var(--ink); }
-.film-phone { max-width: 22rem; margin-inline: auto; border: 0.6rem solid var(--ink); border-radius: 3rem; }
+.film-phone { max-width: 24rem; margin-inline: auto; }
 
 /* Quotes from users */
 .quotes { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 2rem; }
@@ -296,6 +300,13 @@ td .addr { white-space: nowrap; }
 .app { background: var(--ink); color: #fff; border-radius: 2rem; padding: 3.5rem 3rem; margin-top: 6rem; position: relative; overflow: hidden; }
 /* A real screenshot of the app, coming up from the bottom edge */
 .app::after { content: ""; position: absolute; right: 3.5rem; top: 2.8rem; width: 17rem; aspect-ratio: 660 / 1434; background: url("app-iphone-addresses.png") top / cover; border: 6px solid var(--mark); border-radius: 14% / 6.6%; }
+/* A page about one way to make addresses shows that one */
+.app-catch-all::after { background-image: url("strategy-catch-all.png"); }
+.app-plus::after { background-image: url("strategy-plus.png"); }
+.app-subdomain::after { background-image: url("strategy-subdomain.png"); }
+.app-signed::after { background-image: url("strategy-signed.png"); }
+.app-strategies::after { background-image: url("strategies-iphone.png"); }
+.app-replacement::after { background-image: url("safari-iphone-replacement.png"); }
 .app > * { max-width: calc(100% - 20rem); }
 .app h2 { margin: 0; font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.02; letter-spacing: -0.04em; }
 .app p { margin-top: 0.7rem; max-width: 36rem; color: #d7deeb; }
