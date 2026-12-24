@@ -307,16 +307,23 @@
     const bar = demo.querySelector(".bar");
     const title = demo.querySelector("[data-demo-title]");
     const rows = [...panel.querySelectorAll("button")];
+    const options = [...demo.querySelectorAll("datalist option")];
     let site = "github.com";
+
+    // The field has a real suggestion list (a datalist), which the browser draws. The panel is a picture of it that
+    // makes room as soon as the field is in use, so there are never two lists on the screen.
+    const showPanel = () => panel.classList.toggle("away", field.value !== "" || document.activeElement === field);
 
     function render() {
       const name = siteName(site);
       bar.textContent = site;
       title.textContent = `Create your ${site} account`;
-      rows[0].querySelector(".a").textContent = `${name}@you.com`;
-      rows[1].querySelector(".a").textContent = `you+${name}@gmail.com`;
+      [`${name}@you.com`, `you+${name}@gmail.com`].forEach((address, index) => {
+        rows[index].querySelector(".a").textContent = address;
+        options[index].value = address;
+      });
       field.value = "";
-      panel.hidden = false;
+      showPanel();
     }
 
     for (const button of demo.querySelectorAll("[data-site]")) {
@@ -331,15 +338,10 @@
     for (const row of rows) {
       row.addEventListener("click", () => {
         field.value = row.querySelector(".a").textContent;
-        panel.hidden = true;
+        showPanel();
       });
     }
-    field.addEventListener("focus", () => {
-      if (!field.value) panel.hidden = false;
-    });
-    field.addEventListener("input", () => {
-      panel.hidden = field.value !== "";
-    });
+    for (const type of ["focus", "blur", "input"]) field.addEventListener(type, showPanel);
     render();
   }
 

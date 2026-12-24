@@ -163,9 +163,10 @@
 <main id="main">
 
 
+<div class="hero-band">
 <section class="hero wrap" data-demo>
   <div class="hero-text">
-    <h1>Find out who sold your email address</h1>
+    <h1>Find out <span class="lp">who</span> sold your email address</h1>
     <p class="lead">Give every website its own email address. When spam arrives, the address it was sent to names the
     company that passed it on. Localpart fills in those addresses for you in Safari, with 1 tap.</p>
     <div class="actions"><span class="store"><a class="store-badge" href="https://apps.apple.com/app/id6848830003"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Localpart on the App Store" width="169" height="56" onerror="this.closest('.store').classList.add('failed')"></a><span class="badge-price">€4.99, once</span><a class="btn btn-primary fallback" href="https://apps.apple.com/app/id6848830003">Get Localpart for €4.99</a></span></div>
@@ -176,11 +177,16 @@
       <div class="bar">github.com</div>
       <h2 class="phone-title" data-demo-title>Create your github.com account</h2>
       <label for="demo-email">Email</label>
-      <input id="demo-email" type="text" inputmode="email" autocomplete="off" placeholder="Tap an address below">
+      <!-- A real suggestion list, the same web feature the app uses: Safari draws the menu itself. The panel under it
+           is only a picture of that menu, for as long as nobody has gone into the field. -->
+      <input id="demo-email" type="text" inputmode="email" autocomplete="off" autocapitalize="none" spellcheck="false" list="demo-suggestions" placeholder="Tap an address below">
+      <datalist id="demo-suggestions">
+        <option value="github@you.com" label="Personal, on your own domain"></option>
+        <option value="you+github@gmail.com" label="Gmail, with plus addressing"></option>
+      </datalist>
       <div class="panel">
-        <button type="button"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h13A1.5 1.5 0 0 1 19 6.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 3 15.5v-9Zm1.6.3 6.4 5 6.4-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="a">github@you.com</span><span class="d">Personal, on your own domain</span></span></button>
-        <button type="button"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h13A1.5 1.5 0 0 1 19 6.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 3 15.5v-9Zm1.6.3 6.4 5 6.4-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="a">you+github@gmail.com</span><span class="d">Gmail, with plus addressing</span></span></button>
-        <div class="foot">Localpart</div>
+        <button type="button"><span class="a">github@you.com</span><span class="d">Personal, on your own domain</span></button>
+        <button type="button"><span class="a">you+github@gmail.com</span><span class="d">Gmail, with plus addressing</span></button>
       </div>
     </div>
     <div class="demo-sites" role="group" aria-label="Try another site">
@@ -190,9 +196,11 @@
     </div>
   </div>
 </section>
+</div>
 
-<div class="band">
-<section class="wrap caught">
+<div class="band band-ink band-caught">
+<section class="wrap">
+<div class="caught">
   <div>
     <h2>The spam names the sender</h2>
     <p class="prose">You gave <span class="addr">shoeshop@you.com</span> to 1 company. So when a cruise you never entered
@@ -203,19 +211,28 @@
     <div class="spam"><strong>You won a cruise!!!</strong><span class="to">To: <span class="lp">shoeshop</span>@you.com</span></div>
     <div><strong>Your weekly summary</strong><span class="to">To: strava@you.com</span></div>
   </div>
+</div>
+<p class="big-address" aria-hidden="true"><span class="lp">shoeshop</span>@you.com</p>
 </section>
 </div>
 
 <section class="wrap">
   <h2>How it works</h2>
   <ol class="steps">
-    <li><h3>Choose how your addresses are made</h3>
+    <li><div class="scene" aria-hidden="true"><span class="pick on">Catch-all</span><span class="pick">Subdomain per site</span><span class="pick">Plus addressing</span></div>
+      <h3>Choose how your addresses are made</h3>
       <p>A catch-all on your own domain, a subdomain per site, plus addressing, or a signed alias.</p></li>
-    <li><h3>Tap an email field in Safari</h3>
+    <li><div class="scene" aria-hidden="true"><span class="scene-label">Email</span><span class="scene-field"><span class="caret"></span></span><span class="tap"></span></div>
+      <h3>Tap an email field in Safari</h3>
       <p>Safari suggests the address for that site, in a small menu right at the field.</p></li>
-    <li><h3>Pick your address</h3>
+    <li><div class="scene scene-mark" aria-hidden="true"><span class="scene-label">Email</span><span class="scene-field"><span class="addr">shoeshop@you.com</span><span class="tick"></span></span></div>
+      <h3>Pick your address</h3>
       <p>1 tap fills it in. Localpart remembers which address you used where.</p></li>
   </ol>
+  <!-- VIDEO iPhone. Take this comment away once video-iphone.mp4 and video-iphone.jpg are in assets/.
+  <video class="film film-phone" controls playsinline preload="none" poster="./assets/video-iphone.jpg" src="./assets/video-iphone.mp4"
+    aria-label="Localpart on iPhone, 30 seconds: pick an address in Safari, see which one leaked, and replace it"></video>
+  -->
 </section>
 
 <section class="wrap">
@@ -235,7 +252,10 @@
 
 <div class="band">
 <section class="wrap">
-  <h2>A leaked address costs you 1 address</h2>
+  <div class="leak">
+    <h2>A leaked address costs you 1 address</h2>
+    <p class="pills" aria-hidden="true"><span>bookstore</span><span>strava</span><span>github</span><span class="gone">shoeshop</span><span class="new">shoeshop2</span><span>spotify</span><span>airbnb</span><span>webshop</span></p>
+  </div>
   <div class="cols">
     <div>
       <h3>Replace it, keep the rest</h3>
@@ -254,10 +274,15 @@
 </section>
 </div>
 
+<div class="band band-ink">
 <section class="wrap">
   <h2>Every address, and where you used it</h2>
   <p class="prose">The app keeps the list. Search it, see at a glance which address leaked, and replace that one.
   These are screenshots of the app, with made-up sites.</p>
+  <!-- VIDEO Mac. Take this comment away once video-mac.mp4 and video-mac.jpg are in assets/.
+  <video class="film" controls playsinline preload="none" poster="./assets/video-mac.jpg" src="./assets/video-mac.mp4"
+    aria-label="Localpart on the Mac, 28 seconds: pick an address in Safari, find it in the list, and see which one leaked"></video>
+  -->
   <div class="shots">
     <figure class="shot shot-phone">
       <img src="./assets/app-iphone-addresses.png" width="660" height="1434" loading="lazy"
@@ -276,8 +301,10 @@
     </figure>
   </div>
 </section>
+</div>
 
-<section class="wrap">
+<div class="wrap notes">
+<section>
   <h2>What Localpart does not do</h2>
   <div class="prose">
     <p>Localpart does not filter spam and does not hide your domain. It needs a domain with a catch-all, or a mailbox that
@@ -290,7 +317,7 @@
      recording, put a video element
      (controls, playsinline, preload="metadata") after the prose div, inside this section, and point it at a
      file in assets/. Leave the video out if you do not have one. -->
-<section class="wrap founder">
+<section class="founder">
   <div class="prose">
     <h2>Why I built Localpart</h2>
     <p>I give every website its own email address: the name of the site, at my own domain. It works well, until I am on my iPhone and Safari offers the same address everywhere, so I end up typing each one by hand.</p>
@@ -298,8 +325,10 @@
     <p class="signature">Maarten, maker of Localpart</p>
   </div>
 </section>
+</div>
 
-<section class="wrap" id="price">
+<div class="band">
+<section class="wrap pricing" id="price">
   <h2>Pricing</h2>
   <p class="price">€4.99<small>once</small></p>
   <div class="prose">
@@ -307,6 +336,7 @@
   </div>
   <div class="actions"><span class="store"><a class="store-badge" href="https://apps.apple.com/app/id6848830003"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Localpart on the App Store" width="169" height="56" onerror="this.closest('.store').classList.add('failed')"></a><span class="badge-price">€4.99, once</span><a class="btn btn-primary fallback" href="https://apps.apple.com/app/id6848830003">Get Localpart for €4.99</a></span></div>
 </section>
+</div>
 
 <section class="wrap">
   <h2>Questions</h2>
@@ -319,7 +349,7 @@
   <div class="wrap">
     <p class="hero-address" aria-hidden="true"><span class="lp" data-typed="shoeshop,newsletter,webshop,airline,giveaway,quiz">shoeshop</span><span class="caret"></span>@you.com</p>
     <h2>Next time spam arrives, you will know who to blame.</h2>
-    <div class="actions"><span class="store"><a class="store-badge" href="https://apps.apple.com/app/id6848830003"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/en-us?size=250x83" alt="Download Localpart on the App Store" width="169" height="56" onerror="this.closest('.store').classList.add('failed')"></a><span class="badge-price">€4.99, once</span><a class="btn btn-primary fallback" href="https://apps.apple.com/app/id6848830003">Get Localpart for €4.99</a></span></div>
+    <div class="actions"><span class="store"><a class="store-badge" href="https://apps.apple.com/app/id6848830003"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Localpart on the App Store" width="169" height="56" onerror="this.closest('.store').classList.add('failed')"></a><span class="badge-price">€4.99, once</span><a class="btn btn-primary fallback" href="https://apps.apple.com/app/id6848830003">Get Localpart for €4.99</a></span></div>
   </div>
 </section>
 
