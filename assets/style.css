@@ -158,7 +158,7 @@ main:has(.closer) { padding-bottom: 0; }
 .page-head + .wrap > .lead:first-child, .page-head + .wrap > .prose:first-child > .lead:first-child { margin-top: 0; }
 .crumbs { font-size: 1rem; font-weight: 500; margin: 0 0 1.2rem; }
 .crumbs a:hover { background: none; text-decoration-thickness: 3px; }
-.pattern { font: 600 clamp(1.4rem, 5vw, 3rem)/1.3 var(--mono); letter-spacing: -0.04em; margin: 0 0 1.6rem; white-space: nowrap; overflow-x: auto; }
+.pattern { font: 600 clamp(1.4rem, 5vw, 3rem)/1.3 var(--mono); letter-spacing: -0.04em; margin: 0 0 1.6rem; white-space: nowrap; overflow: auto hidden; padding-block: 0.1em; }
 
 section { padding: 0; }
 .band { background: var(--wash); margin-top: 6rem; padding: 6rem 0; overflow-x: clip; }
