@@ -107,7 +107,7 @@ app is out.
 ## Videos of the app
 
 - `video-iphone.mp4` and `video-iphone.jpg` (the picture before it plays), 720 by 1560 pixels, 30 seconds: on the home
-  page, under How it works. Recorded in the simulator, with the captions and the tap marks added afterwards. The mail in
+  page, under How it works: next to the 3 steps on a wide screen, under them on a phone. Recorded in the simulator, with the captions and the tap marks added afterwards. The mail in
   it is drawn, because Localpart does not read mail.
 - `video-mac.mp4` and `video-mac.jpg`, 1600 pixels wide, are still to be made. Their place is above the screenshots, in the
   comment that starts with `VIDEO` in `index.html`. Put the files in `assets/` and take the comment away.
@@ -120,6 +120,9 @@ Three colours: ink, white and the yellow of the highlight. Yellow and ink are us
 yellow and ends with an ink footer. The part of an address that changes per site is highlighted: yellow on white and
 on ink, white on yellow. The block about the app at the end of a page shows `assets/app-iphone-addresses.png`, set in
 `assets/style.css`.
+
+The bars of the browser are yellow too, like the header. Safari 26 takes that colour from the background of `body` and
+other browsers take it from `theme-color` in the head of every page, so keep the two the same.
 
 ## The logo
 
