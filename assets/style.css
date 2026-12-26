@@ -17,7 +17,11 @@
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; font: 400 1.125rem/1.55 var(--sans); color: var(--ink); background: var(--paper); }
+/* The browser takes the colour of its own bars from the page: Safari 26 from the background of the body, other browsers
+   from theme-color in the head. Both are the yellow of the header. The white of the page is on main, which also fills
+   a short page, so that no yellow shows under the footer. */
+body { margin: 0; font: 400 1.125rem/1.55 var(--sans); color: var(--ink); background: var(--mark); min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; background: var(--paper); }
 img, svg { max-width: 100%; }
 /* Three colours: ink, white and the yellow of the highlight. A link is ink with a line under it. */
 a { color: var(--ink); text-underline-offset: 0.18em; text-decoration-thickness: 1.5px; }
@@ -191,6 +195,23 @@ main { padding-bottom: 5rem; }
 .tap { position: absolute; right: 3.4rem; top: 8.2rem; width: 4.2rem; height: 4.2rem; border-radius: 50%; border: 3px solid var(--ink); background: rgba(255, 216, 74, 0.75); }
 .tick { width: 0.65rem; height: 1.15rem; border: solid var(--ink); border-width: 0 3px 3px 0; transform: rotate(45deg) translate(-0.2rem, -0.1rem); flex: none; }
 .steps p { margin-top: 0.5rem; }
+/* On a wide screen the steps stand under each other, with the video of the same 3 steps next to them. */
+@media (min-width: 900px) {
+  .how { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 23rem); gap: 2rem clamp(2.5rem, 6vw, 6rem); margin-top: 3rem; }
+  .how .steps { grid-template-columns: 1fr; gap: 2rem; margin-top: 0; }
+  .how .steps li { display: grid; align-content: center; }
+  .how .steps h3 { margin-top: 0; }
+  .how .film { margin-top: 0; align-self: center; }
+}
+/* No room for the small pictures next to the text: the video shows the same. */
+@media (min-width: 900px) and (max-width: 1119px) { .how .scene { display: none; } }
+@media (min-width: 1120px) {
+  .how .steps li { grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; align-content: stretch; column-gap: 2rem; }
+  .how .scene { grid-row: 1 / -1; height: auto; min-height: 14rem; padding: 0 1.5rem; }
+  .how .tap { top: calc(50% - 0.1rem); }
+  .how .steps h3 { grid-area: 2 / 2; }
+  .how .steps p { grid-area: 3 / 2; }
+}
 
 /* Strategy list on the home page */
 .strategies { list-style: none; padding: 0; margin-top: 3rem; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 29rem), 1fr)); }
