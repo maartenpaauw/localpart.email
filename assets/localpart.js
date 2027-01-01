@@ -2,6 +2,16 @@
 (() => {
   "use strict";
 
+  // ---------- Marks the footer while it is on screen, so Safari on iPhone gets its colour (see style.css) ----------
+
+  const footer = document.querySelector(".site-footer");
+  const under = document.createElement("div");
+  under.className = "under";
+  document.body.append(under);
+  new IntersectionObserver(([entry]) => footer.classList.toggle("on", entry.isIntersecting), {
+    rootMargin: "0px 0px -30px",
+  }).observe(footer);
+
   // ---------- The same rules as the app ----------
 
   const SECOND_LEVEL = new Set(["ac", "co", "com", "edu", "gov", "net", "org"]);

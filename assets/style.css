@@ -16,8 +16,8 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-/* The browser takes the colour of its own bars from the page: Safari 26 from the background of the body, other browsers
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; background: var(--mark); }
+/* The browser takes the colour of its own bars from the page: Safari 26 from the background of the page, other browsers
    from theme-color in the head. Both are the yellow of the header. The white of the page is on main, which also fills
    a short page, so that no yellow shows under the footer. */
 body { margin: 0; font: 400 1.125rem/1.55 var(--sans); color: var(--ink); background: var(--mark); min-height: 100vh; display: flex; flex-direction: column; }
@@ -41,7 +41,7 @@ strong { font-weight: 650; }
 /* The one device of this site: the part that changes per site is highlighted, like selected text. */
 .lp { background: var(--mark); border-radius: 0.24em; padding: 0.02em 0.16em 0.06em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
-.wrap { max-width: var(--page); margin: 0 auto; padding: 0 1.4rem; }
+.wrap { max-width: var(--page); margin: 0 auto; padding: 0 max(1.4rem, env(safe-area-inset-left), env(safe-area-inset-right)); }
 .prose { max-width: var(--prose); }
 .lead { font-size: 1.4rem; line-height: 1.42; margin-top: 1.4rem; }
 .muted { color: var(--muted); }
@@ -360,7 +360,15 @@ td .addr { white-space: nowrap; }
 .forms .sent { font-size: 0.92rem; color: var(--muted); margin-top: 0.7rem; min-height: 1.4em; }
 
 /* Footer */
-.site-footer { background: var(--ink); color: #fff; padding: 5rem 0 4rem; font-size: 1rem; }
+.site-footer { background: var(--ink); color: #fff; padding: 5rem 0 calc(4rem + env(safe-area-inset-bottom)); font-size: 1rem; }
+/* Safari on iPhone and iPad colours the area below the page with the background of the page, or with a fixed element at the
+   edge. localpart.js marks the footer while it is on screen. The strip then colours the area behind the address bar. The layer
+   under the page colours the gap you see when you pull the page up past its end. */
+.under { display: none; }
+@supports (-webkit-touch-callout: none) {
+  .site-footer.on::after { content: ""; position: fixed; z-index: -1; inset: 40% 0 0; background: var(--ink); pointer-events: none; }
+  .site-footer.on ~ .under { display: block; position: fixed; inset: calc(100% - 4px) 0 -60vh; background: var(--ink); pointer-events: none; }
+}
 .site-footer .grid { display: grid; gap: 2rem 3rem; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
 .site-footer h2 { font-size: 1.25rem; margin: 0 0 0.9rem; color: var(--mark); }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
